@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    color: blue;
+    box-sizing: border-box;
+}
+
+/*
+h1,#para,button{
+    color:red;
+}*/
+
+#para{
+    font-size: 30px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    text-align: center;
+}
+
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#underline{
+    color:gold;
+    font-weight: bold;
+}
+
+#button{
+    color:red;
+    font-weight: 900;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    border:1px solid red;
+    padding:25px;
+    margin:20px;
+    box-sizing:border-box;
+}

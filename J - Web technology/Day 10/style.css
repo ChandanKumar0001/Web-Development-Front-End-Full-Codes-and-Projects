@@ -1,0 +1,66 @@
+/* Position in CSS
+1. Static
+2. Relative
+3. Absolute
+4. fixed
+5. sticky
+
+note - Relative and Absolute are hard so practice it 
+HW:- 1 background image, 2 linear gradient, 3 radial gradient padh ke aur practice karke aana tomorrow.
+*/
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*.box{
+    width: 200px;
+    height: 200px;
+    border:1px solid red;
+    padding:25px;
+    margin:25px;
+
+
+    background-image: url('https://images.pexels.com/photos/136320/pexels-photo-136320.jpeg?auto=compress&cs=tinysrgb&w=600');
+    background-repeat: no-repeat;
+    background-size: :900px 500px;
+
+    border-radius:50%;
+
+}*/
+
+
+.parent{
+    width: 500px;
+    border:1px solid red;
+    margin:auto;
+    margin-top: 25px;
+    padding: 15px;
+    position: relative;
+}
+
+.box1,.box2,.box3{
+    border: 1px solid black;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+/*.box1{
+    position: relative;
+    top: 25px;
+    left: 25px;
+}*/
+
+
+/*.box1{
+    border-color: blue;
+    position: absolute;
+    top:0px;
+    left:0px;
+}*/
+
+.box1{
+    position: fixed;
+    border-color: blue;
+    top:0px;
+}

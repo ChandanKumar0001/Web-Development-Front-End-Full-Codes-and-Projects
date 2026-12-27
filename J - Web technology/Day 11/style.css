@@ -1,0 +1,102 @@
+/*h1{
+    background-color: gray;
+    position: sticky;
+    top:0px;
+}
+
+/* NOTE:- Some of the browser like macrosoft edge the skicky is not work */
+
+/*
+#submit{
+    background-color: red;
+    color:white;
+    border: none;
+}
+
+#submit:hover{
+    background-color: blue;
+    color: black;
+    cursor:progress;
+
+}
+
+#submit:active{
+    color:red;
+}
+
+h1:hover{
+    border-color: blue;
+}
+
+#name{
+    border-color: red;
+}
+
+#name:focus{
+    outline: none;
+}
+
+p::first-line{
+    color:red;
+}
+*/
+
+/*.box{
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    /*border-radius:50%;*/
+    /*background-image: linear-gradient(to right,green,red);*/
+   /* background-image:repeating-linear-gradient(green 0px 10px,red 10px 200px);
+}
+
+.box2{
+    width:200px;
+    height:200px;
+    border: 1px solid red;
+    border-radius: 50%;
+    background-image: repeating-radial-gradient(green 0px 10px,red 10px 200px);
+}*/
+
+
+/*.box:hover{
+    /*background-color:red;
+    transform:scale(1.05);*/
+    /*border-radius:50%;*/
+    /*transform: rotate(30deg);
+}
+
+.box{
+    width:200px;
+    height:200px;
+    border: 1px solid black;
+    transition-duration: 2s;
+    /*transition-delay:2s;*/
+    /* transition-property: background-color, transform,border-redius;
+
+}*/
+
+
+ /*button{
+    width:150px;
+    height: 50px;
+    font-size: 25px;
+    border: none;
+    border-radius: 10px;
+    background-image: linear-gradient(red,green);
+    color: white;
+    /*transition-property:transform: ,background-image;*/
+   /* transition-duration: 2s;
+ }
+
+ button:hover{
+    cursor:pointer;
+    /* transform:scale(1.05);*/
+    /* transfrom:rotate(50deg);*/
+    /*transform:translate(100px);
+    background-image: linear-gradient(green,red);
+ }*/
+
+
+
+ 
