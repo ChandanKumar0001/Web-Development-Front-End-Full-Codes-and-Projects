@@ -5,16 +5,61 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Semantic Tag</title>
+
+    <style>
+        div{
+            background-color: pink;
+        }  
+
+        /* The above 👆👆👆👆 div not working when we give her a spefic id class and style using that
+        but if i give the specific id/class but in style we didn't defind her then he follow default given div style details. */
+
+        #middle{
+            background-color: aquamarine;
+            
+        }
+
+        ul{
+            display: inline-flex;
+            gap: 100px;
+            font-weight:lighter;
+            font-size: 30px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+
+        /* in above code we have to write a extra style block because the display inline work on direct child block and
+        the list is not direct child of div so that's why we create a Ul name style block because the list is the direct parent
+        of the list tag  */
+
+        .divclass{
+            background-color: blueviolet;
+            display: block;
+        }
+
+        span{
+            background-color: bisque;
+        }
+
+    </style>
 </head>
 <body>
     <h1>Semantic Tag</h1>
+    <pre><strong>👉 Tag that give us some meaning called semantic tag.
+    Example:- 
+            Semantic Tag:- Table, form, section, article, aside, figure, figcaption, header, footer, main, nav  ->The working is fixed we known
+            Non-Semantic Tag:- div, span -> We didn't know where and for which perpose this will used.</strong></pre>
+
+    <!-- div - The div tag is a block tag that shows every individual content in different-different line or next line -->
+
+    <div id="middle">
+        <ul>
+            <li>Article</li>
+            <li>Courses</li>
+            <li>Notes</li>
+            <li>About</li> 
+    </div> <br>
 
     <div>
-        <ul>
-            <li>article</li>
-            <li>aside</li>
-            <li>details</li>
-            <li>figcaption</li>
             <li>figure</li>
             <li>footer</li>
             <li>header</li>
@@ -26,7 +71,17 @@
             <li>time</li>
             <li>and more than 100</li>
         </ul>
-    </div>
+    </div> <br>
+
+    <div class="divclass">
+            <li>Chandan</li>
+            <li>Kumar</li>
+    </div> <br>
+
+    <!-- Span - The span tag is a inline tag show content in same line -->
+
+    <span>First Span</span>
+    <span>Second Span</span>
 
     <details>
         <summary>Details</summary>
