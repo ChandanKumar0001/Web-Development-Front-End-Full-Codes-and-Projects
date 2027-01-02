@@ -4,13 +4,158 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume</title>
-    <link rel="shortcut icon" href="../Images/Resume.png" type="image/x-icon">
+    <link rel="icon" href="../HTML/Images/Resume.png" type="image/png">
 
-    <Style>
-      
-    </Style>
+    <style>
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .header-row h1,
+  .header-row p {
+    margin: 0;
+  }
+
+  .right-col {
+    text-align: right;
+  }
+
+  hr{
+    border: none;
+    height: 2px;
+    background-color: #000;
+  }
+  #topic{
+    text-align: center;
+    font-weight: bold;
+    font-size: 35px;
+  }
+  .grad{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  #center{
+     display: flex;
+     justify-content: center; /* matches the centered alignment in your screenshot */
+     gap: 100px;               /* adjust space between the two links */
+     flex-wrap: wrap; 
+  }
+  body{
+    font-size: 24px;
+  }
+</style>
+
 </head>
+
 <body>
-    <h1>Chandan Kumar</h1>
+   <header>
+  <div class="header-row">
+    <div>
+      <h1>CHANDAN KUMAR</h1>
+      <p>FULL STACK SOFTWARE DEVELOPER<br>(EX- DEVELOPER OF AIOSELL TECHNOLOGY)</p>
+    </div>
+    <div class="right-col">
+      <div><strong>Email: </strong><a href="mailto:chandankumar84585@gmail.com">chandankumar84585@gmail.com</a></div>
+      <div><b>Mob no: </b>8789145208</div>
+    </div>
+  </div>
+
+  <div class="header-row">
+    <div>
+      <b>LinkedIn: </b><a href="https://linkedin.com">https://linkedin.com</a>
+    </div>
+    <div class="right-col">
+      <b>GitHub: </b><a href="https://github.com/ChandanKumar0001">https://github.com/ChandanKumar0001</a>
+    </div>
+  </div>
+</header>
+<hr>
+<div id="topic">
+    <strong>Education</strong>
+</div>
+<div class="grad">
+
+    <pre><strong>Bachelor of Technology (B-Tech)
+In Electronics & Communication Engineering</strong>
+<em>Bihar Engineering University (BEU) Patna
+August 2024  | Saharsa College of Engineering, Saharsa
+</em></pre><br>
+
+    <pre><strong>Class 12</strong>
+<em>Bihar State Board of Examination (BSEB) Patna
+March 2020       | L.C College Saharsa
+</em></pre><br>
+
+    <pre><strong>Class 10</strong>
+<em>Bihar State Board of Examination (BSEB) Patna
+March 2017       | K.H.S Saharsa
+</em></pre><br>
+
+</div>
+<hr>
+<div id="topic">
+    <strong>Skills Summary</strong>
+</div>
+<div id="skills">
+    <ul>
+        <li><strong>Languages:  </strong>Java, SQL, Python, JavaScript, HTML, CSS</li>
+        <li><strong>Frameworks:  </strong>Spring & Spring Boot, Servlets & Hibernate | Fast API | React JS | Talwind CSS </li>
+        <li><strong>Tools:  </strong>MySQL, SQLite, MS Office, Postman, MongoDB Compass, Git & GitHub</li>
+        <li><strong>Plateforms:  </strong>Visual Studio Code, IntelliJ IDEA, Eclipse, Android Studio, Git Bash</li>
+        <li><strong>Soft Skills:  </strong>Excellent communication, Team collaboration, People Management</li>
+    </ul>
+</div>
+<hr>
+<div id="topic">
+    <strong>Work Experience</strong>
+</div>
+<div id="exp">
+    <strong>Ex-Software Developer (Aiosell Technology Pvt. Ltd.)</strong>
+    <ul>
+        <li><strong>Payment Gateway Integration:  </strong>In my organization, I integrated multiple payment gateway inside the company payment gateway (Aiopay), Using Python and Fast API, I completed this project very fast that day by day improved company’s billings and payments ecosystem fast and reduce the expense.</li>
+        <li><strong>Channel Manager Bug Fixed:  </strong>I fixed a lot of bugs in Channel manager panel that is the backend panel of our organization, which is using Java and Spring Boot.</li>
+        <li><strong>Front-End UI Some Feature Added & Some Bugs Fixed:</strong>I fixed a lot bug in UI and also added some new features in that UI that improve the overall user experience.</li>
+    </ul>
+</div>
+<hr>
+<div id="topic">
+    <strong>Projects</strong>
+</div>
+<div id="proj">
+    <ul>
+        <li><strong>E-Commerce WebApp:  </strong>This is an Ecommerce webapp there I build a lot features that is available in the modern latest Ecommerce app.<br>
+                                      Reference like: Myntra, Flipkart, Amazon and Meesho...etc.</li>
+                                      <div id="center">
+                                      <a href="https://c-ecommerce.netlify.app/">Live Project Link</a>
+                                      <a href="https://github.com/ChandanKumar0001/FrontEnd-Ecommerce">Code Link of GitHub</a>
+                                      </div> <br>
+        <li><strong>OCR Based PDF Converting & Editting WebApp:  </strong>Currently I am working on OCR based PDF Editor and converter tool / webapp, In this project we are developing a web tool for all type of PDF work that will be helpful for people and corporate day to day dealing with document file.</li><br>
+        <div id="center">
+            <a href="https://ck-pdf-s.onrender.com">Live Project Link</a>
+            <a href="https://github.com/ChandanKumar0001/CK-PDF-s">Code Link of GitHub</a>
+        </div>
+    </ul>
+</div>
+<hr>
+<div id="topic">
+    <strong>Certification</strong>
+</div>
+<ul>
+    <li>Internship In Java Full Stack Development ----------------<a href="https://drive.google.com/file/d/1FTL6dxUb_dqwMNGc5Zj7DuoL-z300PYB/view">Link</a></li>
+    <li>IBM SkillBuilds Internship on FED - AICTE & Edunet Foundation -----------<a href="https://drive.google.com/file/d/12bUOqnlwKedsroHjCfQ3DszVgmQZ9cpd/view">Link</a></li>
+    <li>Completed Front-End Course - Internshala ---------------<a href="https://drive.google.com/file/d/13H2iwUSWCCWw_J6TUn9FNkpP1pjiMu6Q/view">Link</a></li>
+    <li>Machine Learning Using Python - E&ICT(IIT Kanpur) ----------<a href="https://drive.google.com/file/d/15a1UpTjsE-8y1h8boiLAn3YtUbk6ReT0/view">Link</a></li>
+</ul>
 </body>
 </html>
